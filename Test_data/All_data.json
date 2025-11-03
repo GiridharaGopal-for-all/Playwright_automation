@@ -1,0 +1,9 @@
+{
+"username" : "rahulshettyacademy",
+"password" :"learning",
+"multipledata":[
+    {"username" : "rahulshettyacademy1","password" :"learning"},    
+    {"username" : "rahulshettyacademy","password" :"learning1"},
+    {"username" : "rahulshettyacademy","password" :"learning"}
+]
+}
